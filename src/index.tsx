@@ -2,19 +2,18 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
 import './styles/index.scss';
-import { BrowserRouter, BrowserRouter as Router} from 'react-router';
-
+import { BrowserRouter } from 'react-router-dom';
+import { TelegramProvider } from './context/TelegramContext';
 
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
 );
 root.render(
   <React.StrictMode>
-    <BrowserRouter>
+    <TelegramProvider>
+      <BrowserRouter>
         <App />
-
-    </BrowserRouter>
-    
+      </BrowserRouter>
+    </TelegramProvider>
   </React.StrictMode>
 );
-

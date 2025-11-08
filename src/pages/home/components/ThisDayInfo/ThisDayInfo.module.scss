@@ -1,4 +1,4 @@
-@import  "../../../../styles/variabels.scss";
+@import "../../../../styles/variabels.scss";
 
 .this_day_info {
   position: relative;
@@ -33,7 +33,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #fff;
+    background-color: var(--tg-theme-secondary-bg-color);
     box-shadow: 1px 4px 10px -1px rgba(71, 147, 255, 0.2);
     border-radius: 50%;
   }
@@ -46,7 +46,7 @@
     color: $base-color;
   }
   .indicator__value {
-    color: var(#{--text-color-default});
+    color: var(--tg-theme-text-color);
   }
 }
 

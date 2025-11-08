@@ -1,4 +1,4 @@
-@import  "../../styles/variabels.scss";
+@import "../../styles/variabels.scss";
 
 .popup  {
   position: absolute;
@@ -14,9 +14,7 @@
   background: $lite-background;
   box-shadow: $box-shadow;
   border-radius: $border-radius;
-  background: $lite-background;
 }
-
 
 .blur {
     position: absolute;
@@ -25,7 +23,6 @@
     height: 100vh;
     background: rgba(0,0,0,0.25);
 }
-
 
 .cloud__image {
   position: absolute;
@@ -40,44 +37,39 @@
     right: 20px;
     cursor: pointer;
 
-
-    swg {
+    svg {
         transition: 0.3s;
     }
-    &hower {
-        swg {
-            transform:rotate(360deg) ;
+    &:hover {
+        svg {
+            transform:rotate(360deg);
         }
     }
-
-   
 }
 
-
-
-  .day {
-        .day__temp {
-            font-weight: 500;
-            font-size: 60px;
-            color: #4793ff;
-            margin-bottom: 10px;
-        }
-    }
-
-    .day__name {
-        font-size: 36px;
+.day {
+    .day__temp {
         font-weight: 500;
+        font-size: 60px;
+        color: var(--tg-theme-link-color);
         margin-bottom: 10px;
     }
-    .day__time {
-        font-size: 14px;
-        color: $base-color;
-        margin-bottom: 10px;
-    }
+}
 
-    .day__city {
-        font-size: 14px;
-        color: $base-color;
-        margin-bottom: 30px;
-        margin-right: 40px;
-    }
+.day__name {
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.day__time {
+    font-size: 14px;
+    color: $base-color;
+    margin-bottom: 10px;
+}
+
+.day__city {
+    font-size: 14px;
+    color: $base-color;
+    margin-bottom: 30px;
+    margin-right: 40px;
+}
